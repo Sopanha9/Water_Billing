@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ថងទឹកភ្លើង</string>
+
+    <string name="signup_title">បង្កើតគណនី</string>
+    <string name="signup_subtitle">ចុះឈ្មោះដើម្បីចាប់ផ្តើម</string>
+    <string name="hint_username">ឈ្មោះអ្នកប្រើប្រាស់</string>
+    <string name="hint_email">អ៊ីមែល</string>
+    <string name="hint_password">ពាក្យសម្ងាត់</string>
+    <string name="hint_confirm_password">បញ្ជាក់ពាក្យសម្ងាត់</string>
+    <string name="action_signup">ចុះឈ្មោះ</string>
+    <string name="action_have_account">មានគណនីរួចហើយ? ចូលគណនី</string>
+
+    <string name="signin_title">ចូលគណនី</string>
+    <string name="signin_subtitle">សូមស្វាគមន៍ត្រឡប់មកវិញ</string>
+    <string name="hint_user_or_email">ឈ្មោះអ្នកប្រើប្រាស់ ឬ អ៊ីមែល</string>
+    <string name="action_signin">ចូលគណនី</string>
+    <string name="action_no_account">មិនទាន់មានគណនី? ចុះឈ្មោះ</string>
+
+    <string name="calc_title">គណនាថ្លៃទឹកភ្លើង</string>
+    <string name="welcome_label">សួស្តី</string>
+    <string name="hint_old_meter">លេខសម្គាល់ចាស់ (Old Meter)</string>
+    <string name="hint_new_meter">លេខសម្គាល់ថ្មី (New Meter)</string>
+    <string name="action_calculate">គណនាការទូទាត់</string>
+    <string name="label_customer">អគ្គិសនីប្រើប្រាស់បាន</string>
+    <string name="label_total_kw">ថាមពលសរុប (kW)</string>
+    <string name="label_total_price">តម្លៃសរុប (៛)</string>
+
+    <string name="error_empty_fields">សូមបំពេញព័ត៌មានទាំងអស់</string>
+    <string name="error_password_mismatch">ពាក្យសម្ងាត់មិនត្រូវគ្នាទេ</string>
+    <string name="error_invalid_credentials">ឈ្មោះឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ</string>
+    <string name="error_meter_reading">លេខសម្គាល់ថ្មីត្រូវតែធំជាងឬស្មើលេខសម្គាល់ចាស់</string>
+    <string name="error_invalid_number">សូមបញ្ចូលលេខត្រឹមត្រូវ</string>
+</resources>
